@@ -1,0 +1,43 @@
+{
+  "name": "money-test-",
+  "version": "1.0.0",
+  "description": "An interactive, hypothetical financial cash-flow simulator for comparing strategies over time. The project uses fictional demo data, editable inputs, and no bank or exchange integrations. It is not financial advice and does not execute transactions.",
+  "scripts": {
+    "test": "node --test engine.test.ts",
+    "dev": "vite",
+    "typecheck": "tsc",
+    "build": "vite build --base=/Money-test-/ --outDir docs",
+    "lint": "eslint .",
+    "smoke": "node smoke.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eddyomar1/Money-test-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/eddyomar1/Money-test-/issues"
+  },
+  "homepage": "https://github.com/eddyomar1/Money-test-#readme",
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6"
+  }
+}
